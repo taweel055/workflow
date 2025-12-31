@@ -1,0 +1,21 @@
+# Video generation and processing
+moviepy>=1.0.3
+opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
+
+# Image processing
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Background removal
+rembg>=2.0.50
+
+# CLI interface
+click>=8.1.0
+rich>=13.0.0
+
+# Progress bar
+tqdm>=4.65.0
+
+# Color handling
+colorama>=0.4.6
